@@ -1,0 +1,154 @@
+# RS3Dev - Global .gitignore
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+.vs/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-project
+
+# Build outputs
+bin/
+build/
+dist/
+target/
+out/
+*.class
+*.jar
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Gradle
+.gradle/
+gradle-wrapper.jar
+gradlew
+gradlew.bat
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# Rust/Cargo
+Cargo.lock
+target/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.log.*
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# RS3 Specific - Cache and Assets
+cache/
+extracted/
+rendered_maps/
+*.cache
+
+# RS3 Specific - Client binaries
+launchers/win/original.exe
+launchers/win/patched.exe
+win64.exe
+
+# RS3 Specific - Keys and Secrets
+data/config/server.toml
+data/rsa/private.key
+xteas.toml
+*.key
+
+# Documentation build files
+docs/_build/
+site/
+
+# Node (if using any JS tools)
+node_modules/
+npm-debug.log
+package-lock.json
+yarn.lock
+
+# IntelliJ
+*.iml
+*.iws
+*.ipr
+
+# Visual Studio
+.vs
+*.sln.DotSettings.user
+
+# JetBrains
+.idea/
+
+# Debugging
+*.pdb
+*.dwarf
+
+# Large files (don't commit)
+*.iso
+*.dmg
+*.tar.gz
+*.zip
+*.7z
+
+# Exclude data folders that are large
+data/cache/**
+data/launchers/**
+data/extracted/**
+
+# But keep structure
+!data/cache/.gitkeep
+!data/launchers/.gitkeep
+!data/extracted/.gitkeep
+!data/xteas/.gitkeep
+!data/config/.gitkeep
+!data/rsa/.gitkeep
